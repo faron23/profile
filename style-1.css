@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  padding: 8px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  box-shadow: 0 5px 5px 0 rgba(0, 0, 0, 0.046);
+}
+
+.logo {
+  color: rgb(6, 133, 206);
+  font-weight: 600;
+  font-size: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+nav ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero-section {
+  margin-top: 40px;
+  width: 400px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+}
+
+.hero-section small {
+  padding: 8px 16px;
+  background-color: rgba(6, 133, 206, 0.169);
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+  color: rgb(6, 133, 206);
+}
+
+.hero-section h1 {
+  font-weight: bolder;
+  line-height: 10px;
+}
+.hero-section h1 span {
+  color: rgb(6, 133, 206);
+}
+
+.hero-section p {
+  font-weight: 600;
+}
+
+.hero-section button {
+  padding: 16px 20px;
+  background-color: rgb(0, 104, 178);
+  border-radius: 8px;
+  border: none;
+  color: white;
+}
